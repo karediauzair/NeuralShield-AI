@@ -1,4 +1,4 @@
-🛡️ NeuralShield AI
+# 🛡️ NeuralShield AI
 ### Intelligent Mobile Cybersecurity & AI-Powered Threat Intelligence
 
 > Making digital security smarter, simpler, and accessible to everyone.
