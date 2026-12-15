@@ -306,7 +306,7 @@ The long-term goal is to develop an intelligent mobile security companion that h
 
 | Phase | Planned Development |
 |---|---|
-| Phase 1 | Integration of NeuralTrace and ThreatLens |
+| Phase 1 | Core Platform Integration |
 | Phase 2 | Unified backend and threat intelligence engine |
 | Phase 3 | Android application development |
 | Phase 4 | QR Shield and Share-to-Protect |
